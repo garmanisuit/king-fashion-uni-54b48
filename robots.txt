@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://garmanisuit.github.io/king-fashion-uni-54b48/sitemap.xml
